@@ -9,3 +9,5 @@ Welcome to the ubuntu-printing-app wiki!
 - ubuntu-ui-extras (latest)
 - content-hub (latest)
 - ubuntu-system-settings (latest) [for configuration]
+and the environment variable
+QT_PRINTER_MODULE=qtubuntu-print
